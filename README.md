@@ -302,8 +302,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Your Name**  
-[LinkedIn](https://linkedin.com/in/yourprofile) | [Email](mailto:your.email@example.com) | [Portfolio](https://yourportfolio.com)
+**Farhan**  
+[LinkedIn](https://www.linkedin.com/in/md-farhan-azam-86158a348/) | [Email](farhanazam140@gmail.com) | 
 
 ---
 
